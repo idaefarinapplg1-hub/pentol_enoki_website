@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - Pentol Enoki</title>
+  <style>
+    body.login-body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ff8a00, #e52e71);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .login-container {
+      width: 100%;
+      max-width: 420px;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+      text-align: center;
+      color: #333;
+    }
+
+    .input-group {
+      text-align: left;
+      margin-bottom: 20px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      margin-top: 5px;
+      font-size: 14px;
+    }
+
+    .btn-login {
+      width: 100%;
+      background: linear-gradient(135deg, #ff8a00, #e52e71);
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body class="login-body">
+  <div class="login-container">
+    <h2>Masuk Akun</h2>
+    <p class="subtitle">Silakan login untuk melanjutkan</p>
+
+    <form action="login.php" method="POST">
+
+      <div class="input-group">
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Masukkan email" required>
+      </div>
+
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Masukkan password" required>
+      </div>
+
+      <button type="submit" class="btn-login">Masuk</button>
+    </form>
+
+    <p class="register-text">Belum punya akun?  
+      <a href="register.html">Daftar</a>
+    </p>
+  </div>
+</body>
+</html>
